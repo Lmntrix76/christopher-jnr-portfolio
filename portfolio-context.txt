@@ -1,0 +1,15 @@
+Christopher Jnr is a web developer based in Durban, South Africa.
+He builds websites for all kinds of businesses, not just construction companies or cafes.
+Services presented in this portfolio: business websites, website redesigns, landing pages, digital menus and catalogues, portfolios and project showcases, and interactive interfaces.
+Approach: understand the business and audience; agree the page structure and visual direction; develop the experience; review and prepare for launch.
+Public email: jnrntloko34@gmail.com
+Public phone: 078 106 0420. International: +27 78 106 0420.
+WhatsApp: https://wa.me/27781060420
+Featured work is independently created proposals, NOT commissioned client work or endorsements:
+1. Strangers Coffee: cafe website proposal with homepage, menu layout, gallery, and ordering/reservation interface. Preview: https://strangers-coffee.issabarber.workers.dev/
+2. Bean Hunters: cafe website proposal with homepage, menu, gallery, family activities, and table-booking interface. Preview: https://bean-hunters.issabarber.workers.dev/
+3. MMC Projects: construction website proposal with civil/building services, project imagery, galleries, and enquiry interface. Preview: https://mmc-projects-website.issabarber.workers.dev/
+The public pages expose JavaScript modules and CSS, and the previews use workers.dev addresses. Specific frameworks, databases, backend integrations, payment processing, and operational ordering or booking services have not been confirmed.
+No verified client testimonials, revenue results, delivery guarantees, fixed pricing, or availability commitments are supplied.
+For industries beyond the examples, explain that the portfolio demonstrates transferable presentation and navigation patterns. Do not pretend a relevant commissioned project exists.
+The website domain will be decided later.
